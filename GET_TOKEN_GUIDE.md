@@ -106,10 +106,14 @@ python src/main.py
 
 ### Q：Token 是什麼樣的？
 
-**A：** Token 看起來像這樣（示例，不是真實的）：
+**A：** Token 看起來像一串很長的字符，格式類似：
 ```
-MTk4NjIyNDgzNDU3Nzk4NzUy.Clwa7A.ZZrCUVxkCZqWGEVkKejj37HK76a
+YOUR_DISCORD_BOT_TOKEN_HERE
+(包含字母、數字和特殊字符)
 ```
+
+**重要：** 不要分享你的實際 Token！
+
 
 ### Q：在哪裡可以找到 Bot 的邀請鏈接？
 
